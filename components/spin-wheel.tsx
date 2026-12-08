@@ -224,7 +224,6 @@ const SegmentLabel = ({
             fill="white"
             fontSize={fontSize}
             fontWeight={700}
-            fontFamily="Arial, Helvetica, sans-serif"
             textAnchor="middle"
             dominantBaseline="middle"
             transform={`rotate(${rotate} ${x} ${y})`}
