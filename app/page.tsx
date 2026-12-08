@@ -1,7 +1,7 @@
-export default function Home() {
-    return (
-        <div className="text-3xl font-bold underline">
-            <h1> Hello World </h1>
-        </div>
-    );
-}
+import { SpinWheel } from "@/components/spin-wheel";
+
+const Home = () => {
+    return <SpinWheel />;
+};
+
+export default Home;
